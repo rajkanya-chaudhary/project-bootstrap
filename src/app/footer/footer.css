@@ -1,0 +1,15 @@
+/* .nav
+{
+    width: 20px;
+
+} */
+ .navbar-nav {
+    gap: 50px; /* har item ke beech me 20px gap */
+}
+.navbar-nav .nav-item {
+    margin-left: 15px; /* left side me gap */
+}
+.navbar-nav {
+    background-color: aqua; /* har item ke beech me 20px gap */
+}
+

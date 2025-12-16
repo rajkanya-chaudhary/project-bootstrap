@@ -1,0 +1,27 @@
+/* .form
+{
+    width: 40%;
+} */
+ .form-center {
+    min-height: 50vh;          /* full screen height */
+    display: flex;
+    justify-content: center;    /* horizontal center */
+    /* align-items: center;        vertical center */
+    /* align-items: flex-start;   upar le aayega */
+    padding-top: 30px;         /* thoda gap upar se */
+    /* align-items: flex-end;    niche le aayega */
+    padding-bottom: 20px;     /* bottom se thoda gap */
+
+
+
+
+}
+
+form {
+    width: 100%;
+    max-width: 400px;           /* form ki max width */
+    padding: 25px;
+    border-radius: 10px;
+    background: #b3b1b1;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
